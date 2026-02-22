@@ -1,0 +1,9 @@
+{
+  "name": "Remix: NariShield",
+  "description": "AI-powered real-time women safety and emergency response application featuring SOS, live tracking, voice activation, and risk zone detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
